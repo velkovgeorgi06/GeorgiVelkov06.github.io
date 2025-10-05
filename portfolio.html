@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | GV</title>
+        <link href="css/styles.css" type="text/css" rel="stylesheet"/>
+        <style>
+          .portfolio_grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    .portfolio_item {
+      width: 250px;
+      background: #fff;
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .portfolio_item img {
+      max-width: 200px;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin: 0 auto 1rem auto;
+      display: block;
+    }
+        </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar_container">
+      <a href="index.html" id="navbar_logo">GV</a>
+    <ul class="navbar_menu">
+      <li class="navbar_item">
+        <a href="index.html" class="navbar_link">About Me</a>
+      </li>
+      <li class="navbar_item">
+        <a href="cv.html" class="navbar_link">CV</a>
+      </li>
+      <li class="navbar_item">
+        <a href="portfolio.html" class="navbar_link">Portfolio</a>
+      </li>
+    </ul>
+    </div>
+  </nav>
+  <section class="content">
+    <h1>Portfolio</h1>
+    <div class="portfolio_grid">
+      <div class="portfolio_item">
+      <img src="images/project_one.png" id="Project-One" alt="Project One">
+      <h3>Task Manager App</h3>
+      <p>Description: A web-based application that allows users to create, edit, and track tasks with due dates and categories.
+         Technologies: JavaScript (ES6), React, Node.js, MongoDB.</p>
+      </div>
+      <div class="portfolio_item">
+      <img src="images/project_two.png" id="Project-Two" alt="Project Two">
+      <h3>Weather Dashboard</h3>
+      <p>Description: A simple dashboard that displays current weather and forecasts using a public weather API.
+         Technologies: HTML, CSS, JavaScript, OpenWeather API, Bootstrap.</p>
+      </div>
+      <div class="portfolio_item">
+      <img src="images/project_three.png" id="Project-Three" alt="Project Three">
+      <h3>E-commerce Store (Mock Project)</h3>
+      <p>Description: A prototype online shop with product listings, shopping cart, and checkout simulation.
+         Technologies: React, Redux, Express.js, Firebase.</p>
+      </div>
+      <div class="portfolio_item">
+      <img src="images/project_four.png" id="Project-One" alt="Project One">
+      <h3>Blog Platform</h3>
+      <p>Description: A blogging system where users can create, edit, and publish articles. Includes comment support.
+         Technologies: Node.js, Express, Handlebars, MongoDB.</p>
+      </div>
+      <div class="portfolio_item">
+      <img src="images/project_five.png" id="Project-One" alt="Project One">
+      <h3>Portfolio Gallery (Image Showcase)</h3>
+      <p>Description: An interactive gallery with filters and lightbox preview for photography or design work.
+         Technologies: HTML, CSS, JavaScript, Masonry.js.</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
